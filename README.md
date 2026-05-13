@@ -60,7 +60,3 @@ pytest -v        # Verbose output
 - `GET /api/recipes/export` - Export JSON
 
 ---
-
-> **Tip:** If you run into any issues, use your AI assistant — it can help you debug errors, understand the code, and get unstuck quickly.
-
-*Part of [mynextproject.dev](https://mynextproject.dev) - Learn to code like a professional*
